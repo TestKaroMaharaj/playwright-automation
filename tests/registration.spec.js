@@ -9,7 +9,7 @@ test('Registration Page', async({ page }) => {
         console.log('Page URL is :- ', pageUrl);
         await expect(page).toHaveURL('https://d9-customer.credilio.in/v2/credit-card/apply?utm_org_code=ORG01093&pageState=CREATE_LEAD');
 
-        await page.close;
+
 
 
     }
