@@ -1,4 +1,4 @@
-const { test, except, expect } = require('@playwright/test');
+const { test,  expect } = require('@playwright/test');
 
 test('Registration Page', async({ page }) => {
         await page.goto('https://d9-customer.credilio.in/v2/credit-card/apply?utm_org_code=ORG01093&pageState=CREATE_LEAD');
